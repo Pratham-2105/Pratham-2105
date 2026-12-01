@@ -1,4 +1,4 @@
-Current Project - [matri](https://github.com/Pratham-2105/maitre)
+Current Project - [matrie](https://github.com/Pratham-2105/maitre)
 
  
 ## Notable Projects
