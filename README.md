@@ -1,12 +1,12 @@
-Current Project - [GEMM-X](https://github.com/Pratham-2105/gemmx-cpp)
-[BLOG](https://pratham-2105.github.io/gemmx-cpp/)
+Current Project - [matri](https://github.com/Pratham-2105/maitre)
+
  
 ## Notable Projects
  
 * [CNeural](https://github.com/Pratham-2105/CNeural) - Feedforward neural network built from scratch in C++
 * [tensorgrad](https://github.com/Pratham-2105/tensorgrad-cpp) - Tensor autograd engine in C++ with MNIST training (96.11% accuracy)
 * [micrograd-cpp](https://github.com/Pratham-2105/micrograd-cpp) - Scalar autograd engine in C++ (Karpathy micrograd port)
-* [GEMM-X](https://github.com/Pratham-2105/gemmx-cpp) - CPU matrix multiplication study, V0→V4 kernel optimizations, peak 125 GFLOP/s
+* [GEMM-X](https://github.com/Pratham-2105/gemmx-cpp) - CPU matrix multiplication study, V0→V4 kernel optimizations, peak 125 GFLOP/s [BLOG](https://pratham-2105.github.io/gemmx-cpp/)
 * [Jarvis](https://github.com/Pratham-2105/version-aware-rag) - Version-aware RAG engine with MCP server and CLI
 
 ## Programmers I like
