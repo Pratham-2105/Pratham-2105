@@ -24,7 +24,7 @@ B.Tech IT student (NIET, 2028) who likes building things from scratch: autograd 
 `C++` · `Java` · `Python` · `TypeScript` · `Spring Boot` · `FastAPI` · `PostgreSQL` · `LangGraph` · `React Native` · `Git` · `Linux`
 
 ### Programmers I learn from
-[Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) · [Magicalbat](https://www.youtube.com/@Magicalbat) · [Daniel Hirsch](https://www.youtube.com/@HirschDaniel) · [Caleb Writes Code](https://www.youtube.com/@CalebWritesCode) · [codestorywithMIK](https://www.youtube.com/@codestorywithMIK) · [TLE Eliminators](https://www.youtube.com/@TLE_Eliminators) · [Striver](https://www.youtube.com/@takeUforward) · [Coding Jesus](https://www.youtube.com/@CodingJesus)
+[Andrej Karpathy](https://www.youtube.com/@AndrejKarpathy) · [Magicalbat](https://www.youtube.com/@Magicalbat) · [Daniel Hirsch](https://www.youtube.com/@HirschDaniel) · [Caleb Writes Code](https://www.youtube.com/@CalebWritesCode) · [codestorywithMIK](https://www.youtube.com/@codestorywithMIK) · [TLE Eliminators](https://www.youtube.com/@TLE_Eliminators) · [Striver](https://www.youtube.com/@takeUforward) · [Coding Jesus](https://www.youtube.com/@CodingJesus) · [Rivaan Ranawat](https://www.youtube.com/@RivaanRanawat)
 
 ### Reach me
 contact.pratham21@gmail.com
